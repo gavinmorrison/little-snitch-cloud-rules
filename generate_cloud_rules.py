@@ -156,7 +156,7 @@ def extract_rules(endpoints: Any) -> List[Dict[str, Any]]:
                 if service.get("tcpPorts"):
                     rules.append(create_rule(service, key, value, notes, protocol="tcp", ports=service["tcpPorts"]))
                     # Add UDP 443 rule if FORCE_QUIC_OVERRIDE is true and TCP 443 is present
-                    if FORCE_QUIC_OVERRIDE and "443" in service["tcpPorts"].split(","):
+                    if FORCE_QUIC_OVERRIDE and "443" in service["tcpPorts"].split(",") and "443" not in service.get("udpPorts", "").split(","):
                         rules.append(create_rule(service, key, value, notes, protocol="udp", ports="443"))
                 if service.get("udpPorts"):
                     rules.append(create_rule(service, key, value, notes, protocol="udp", ports=service["udpPorts"]))
@@ -170,7 +170,7 @@ def extract_rules(endpoints: Any) -> List[Dict[str, Any]]:
                 if service.get("tcpPorts"):
                     rules.append(create_rule(service, "remote-addresses", [ip], notes, protocol="tcp", ports=service["tcpPorts"]))
                     # Add UDP 443 rule if FORCE_QUIC_OVERRIDE is true and TCP 443 is present
-                    if FORCE_QUIC_OVERRIDE and "443" in service["tcpPorts"].split(","):
+                    if FORCE_QUIC_OVERRIDE and "443" in service["tcpPorts"].split(",") and "443" not in service.get("udpPorts", "").split(","):
                         rules.append(create_rule(service, "remote-addresses", [ip], notes, protocol="udp", ports="443"))
                 if service.get("udpPorts"):
                     rules.append(create_rule(service, "remote-addresses", [ip], notes, protocol="udp", ports=service["udpPorts"]))
@@ -214,11 +214,94 @@ def generate_ov_file(rules: List[Dict[str, Any]], provider: str = "microsoft") -
 
     logging.info(f"Little Snitch rule file generated: {file_path}")
 
+TARGET_TYPES = {
+    "remote-hosts": "Host",
+    "remote-domains": "Wildcard domain",
+    "remote-addresses": "Address",
+}
+
+def generate_markdown_summary(rules: List[Dict[str, Any]], provider: str = "microsoft") -> None:
+    """
+    Write a human-readable Markdown summary of the rules next to the .lsrules file.
+
+    Rules are grouped by service, category, and target, so the TCP and UDP rules for
+    one target share a row. The output is deterministic (no timestamps), so it only
+    changes when the rules do.
+
+    Args:
+        rules: The rules written to the .lsrules file.
+        provider: The cloud provider name (used for naming the file).
+
+    Raises:
+        IOError: If writing to the file fails.
+    """
+    # dicts preserve insertion order, so rows keep the order of the source data
+    rows: Dict[tuple, Dict[str, set]] = {}
+    for rule in rules:
+        meta = dict(line.split(": ", 1) for line in rule.get("notes", "").splitlines() if ": " in line)
+        key_name = next(k for k in TARGET_TYPES if k in rule)
+        row_key = (
+            meta.get("serviceAreaDisplayName", ""),
+            meta.get("category", ""),
+            TARGET_TYPES[key_name],
+            # remote-domains rules came from '*.example.com' entries, so show them as written
+            f"*.{rule[key_name][0]}" if key_name == "remote-domains" else rule[key_name][0],
+        )
+        # Merge ports per protocol, as separate source entries can cover the same target
+        protocols = rows.setdefault(row_key, {})
+        if "protocol" in rule:
+            protocols.setdefault(rule["protocol"].upper(), set()).update(p.strip() for p in rule["ports"].split(","))
+
+    def cell(text: str) -> str:
+        return text.replace("|", "\\|")
+
+    def format_ports(protocols: Dict[str, set]) -> str:
+        if not protocols:
+            return "Any"
+        # Numeric order by (first) port number, so '443' sorts before '19302-19309'
+        return "; ".join(
+            f"{protocol} {', '.join(sorted(ports, key=lambda p: int(p.split('-')[0])))}"
+            for protocol, ports in sorted(protocols.items())
+        )
+
+    header = ["Service", "Category", "Type", "Target", "Ports"]
+    body = [
+        [cell(service), cell(category), target_type, f"`{cell(target)}`", cell(format_ports(protocols))]
+        for (service, category, target_type, target), protocols in rows.items()
+    ]
+    # Pad every cell to its column's widest entry so the raw Markdown lines up
+    widths = [max(len(row[i]) for row in [header] + body) for i in range(len(header))]
+
+    def table_row(cells: List[str]) -> str:
+        return "| " + " | ".join(text.ljust(width) for text, width in zip(cells, widths)) + " |"
+
+    lines = [
+        f"# {provider.capitalize()} Cloud Access",
+        "",
+        f"Human-readable summary of `cloud_rules_{provider}.lsrules`. Generated automatically; do not edit.",
+        "",
+        f"{len(rows)} targets from {len(rules)} rules.",
+        "",
+        table_row(header),
+        "|" + "|".join("-" * (width + 2) for width in widths) + "|",
+    ] + [table_row(row) for row in body]
+
+    file_path = os.path.join(OUTPUT_DIR, f"cloud_rules_{provider}.md")
+    try:
+        with open(file_path, "w") as file:
+            file.write("\n".join(lines) + "\n")
+    except IOError as e:
+        logging.error(f"Failed to write the Markdown summary for {provider}.")
+        raise e
+
+    logging.info(f"Markdown summary generated: {file_path}")
+
 def main() -> None:
     try:
         endpoints = fetch_microsoft_endpoints()
         rules = extract_rules(endpoints)
         generate_ov_file(rules, provider="microsoft")
+        generate_markdown_summary(rules, provider="microsoft")
         logging.info("Done! You can now subscribe to the generated .lsrules file in Little Snitch.")
     except Exception as e:
         logging.error(f"An error occurred: {e}")

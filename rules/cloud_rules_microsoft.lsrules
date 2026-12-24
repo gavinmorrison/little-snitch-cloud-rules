@@ -27,16 +27,6 @@
             "action": "allow",
             "process": "ANY",
             "remote-hosts": [
-                "outlook.cloud.microsoft"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-hosts": [
                 "outlook.office.com"
             ],
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
@@ -57,31 +47,11 @@
             "action": "allow",
             "process": "ANY",
             "remote-hosts": [
-                "outlook.office.com"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-hosts": [
                 "outlook.office365.com"
             ],
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-hosts": [
-                "outlook.office365.com"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -102,16 +72,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "13.107.6.152/31"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -132,16 +92,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "13.107.18.10/31"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -162,16 +112,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "13.107.128.0/22"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -192,16 +132,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "40.96.0.0/13"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -222,16 +152,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "40.104.0.0/15"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -252,16 +172,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "52.96.0.0/14"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -282,16 +192,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "131.253.33.215/32"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -312,16 +212,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "132.245.0.0/16"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -342,16 +232,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "150.171.32.0/22"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -372,16 +252,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "204.79.197.215/32"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -402,16 +272,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2603:1006::/36"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -432,16 +292,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2603:1016::/36"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -462,16 +312,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2603:1026::/36"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -492,16 +332,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2603:1036::/36"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -522,16 +352,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2603:1046::/36"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -552,16 +372,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2603:1056::/36"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -582,16 +392,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2620:1ec:4::152/128"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -612,16 +412,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2620:1ec:4::153/128"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -642,16 +432,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2620:1ec:c::10/128"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -672,16 +452,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2620:1ec:c::11/128"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -702,16 +472,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2620:1ec:d::10/128"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -732,16 +492,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2620:1ec:d::11/128"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -762,16 +512,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2620:1ec:8f0::/46"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -792,16 +532,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2620:1ec:900::/46"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -822,16 +552,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2620:1ec:a92::152/128"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -852,16 +572,6 @@
             "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2620:1ec:a92::153/128"
-            ],
-            "notes": "id: 1\nserviceArea: Exchange\nserviceAreaDisplayName: Exchange Online\nurls: ['outlook.cloud.microsoft', 'outlook.office.com', 'outlook.office365.com']\nips: ['13.107.6.152/31', '13.107.18.10/31', '13.107.128.0/22', '40.96.0.0/13', '40.104.0.0/15', '52.96.0.0/14', '131.253.33.215/32', '132.245.0.0/16', '150.171.32.0/22', '204.79.197.215/32', '2603:1006::/36', '2603:1016::/36', '2603:1026::/36', '2603:1036::/36', '2603:1046::/36', '2603:1056::/36', '2620:1ec:4::152/128', '2620:1ec:4::153/128', '2620:1ec:c::10/128', '2620:1ec:c::11/128', '2620:1ec:d::10/128', '2620:1ec:d::11/128', '2620:1ec:8f0::/46', '2620:1ec:900::/46', '2620:1ec:a92::152/128', '2620:1ec:a92::153/128']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -1467,16 +1177,6 @@
             "action": "allow",
             "process": "ANY",
             "remote-domains": [
-                "lync.com"
-            ],
-            "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-domains": [
                 "teams.cloud.microsoft"
             ],
             "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
@@ -1497,31 +1197,11 @@
             "action": "allow",
             "process": "ANY",
             "remote-domains": [
-                "teams.cloud.microsoft"
-            ],
-            "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-domains": [
                 "teams.microsoft.com"
             ],
             "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-domains": [
-                "teams.microsoft.com"
-            ],
-            "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -1557,31 +1237,11 @@
             "action": "allow",
             "process": "ANY",
             "remote-hosts": [
-                "teams.cloud.microsoft"
-            ],
-            "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-hosts": [
                 "teams.microsoft.com"
             ],
             "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-hosts": [
-                "teams.microsoft.com"
-            ],
-            "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -1602,16 +1262,6 @@
             "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "52.112.0.0/14"
-            ],
-            "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -1632,16 +1282,6 @@
             "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "52.122.0.0/15"
-            ],
-            "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -1662,16 +1302,6 @@
             "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2603:1027::/48"
-            ],
-            "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -1692,16 +1322,6 @@
             "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2603:1037::/48"
-            ],
-            "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -1722,16 +1342,6 @@
             "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2603:1047::/48"
-            ],
-            "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -1752,16 +1362,6 @@
             "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2603:1057::/48"
-            ],
-            "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -1782,16 +1382,6 @@
             "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2603:1063::/38"
-            ],
-            "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -1812,16 +1402,6 @@
             "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2620:1ec:6::/48"
-            ],
-            "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -1842,16 +1422,6 @@
             "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2620:1ec:40::/42"
-            ],
-            "notes": "id: 12\nserviceArea: Skype\nserviceAreaDisplayName: Microsoft Teams\nurls: ['*.lync.com', '*.teams.cloud.microsoft', '*.teams.microsoft.com', 'teams.cloud.microsoft', 'teams.microsoft.com']\nips: ['52.112.0.0/14', '52.122.0.0/15', '2603:1027::/48', '2603:1037::/48', '2603:1047::/48', '2603:1057::/48', '2603:1063::/38', '2620:1ec:6::/48', '2620:1ec:40::/42']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Allow\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -1966,16 +1536,6 @@
         {
             "action": "allow",
             "process": "ANY",
-            "remote-domains": [
-                "sharepoint.com"
-            ],
-            "notes": "id: 31\nserviceArea: SharePoint\nserviceAreaDisplayName: SharePoint Online and OneDrive for Business\nurls: ['*.sharepoint.com']\nips: ['13.107.136.0/22', '40.108.128.0/17', '52.104.0.0/14', '104.146.128.0/17', '150.171.40.0/22', '2603:1061:1300::/40', '2603:1063:6000::/35', '2620:1ec:8f8::/46', '2620:1ec:908::/46', '2a01:111:f402::/48']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
             "remote-addresses": [
                 "13.107.136.0/22"
             ],
@@ -1997,31 +1557,11 @@
             "action": "allow",
             "process": "ANY",
             "remote-addresses": [
-                "13.107.136.0/22"
-            ],
-            "notes": "id: 31\nserviceArea: SharePoint\nserviceAreaDisplayName: SharePoint Online and OneDrive for Business\nurls: ['*.sharepoint.com']\nips: ['13.107.136.0/22', '40.108.128.0/17', '52.104.0.0/14', '104.146.128.0/17', '150.171.40.0/22', '2603:1061:1300::/40', '2603:1063:6000::/35', '2620:1ec:8f8::/46', '2620:1ec:908::/46', '2a01:111:f402::/48']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
                 "40.108.128.0/17"
             ],
             "notes": "id: 31\nserviceArea: SharePoint\nserviceAreaDisplayName: SharePoint Online and OneDrive for Business\nurls: ['*.sharepoint.com']\nips: ['13.107.136.0/22', '40.108.128.0/17', '52.104.0.0/14', '104.146.128.0/17', '150.171.40.0/22', '2603:1061:1300::/40', '2603:1063:6000::/35', '2620:1ec:8f8::/46', '2620:1ec:908::/46', '2a01:111:f402::/48']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "40.108.128.0/17"
-            ],
-            "notes": "id: 31\nserviceArea: SharePoint\nserviceAreaDisplayName: SharePoint Online and OneDrive for Business\nurls: ['*.sharepoint.com']\nips: ['13.107.136.0/22', '40.108.128.0/17', '52.104.0.0/14', '104.146.128.0/17', '150.171.40.0/22', '2603:1061:1300::/40', '2603:1063:6000::/35', '2620:1ec:8f8::/46', '2620:1ec:908::/46', '2a01:111:f402::/48']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -2042,16 +1582,6 @@
             "notes": "id: 31\nserviceArea: SharePoint\nserviceAreaDisplayName: SharePoint Online and OneDrive for Business\nurls: ['*.sharepoint.com']\nips: ['13.107.136.0/22', '40.108.128.0/17', '52.104.0.0/14', '104.146.128.0/17', '150.171.40.0/22', '2603:1061:1300::/40', '2603:1063:6000::/35', '2620:1ec:8f8::/46', '2620:1ec:908::/46', '2a01:111:f402::/48']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "52.104.0.0/14"
-            ],
-            "notes": "id: 31\nserviceArea: SharePoint\nserviceAreaDisplayName: SharePoint Online and OneDrive for Business\nurls: ['*.sharepoint.com']\nips: ['13.107.136.0/22', '40.108.128.0/17', '52.104.0.0/14', '104.146.128.0/17', '150.171.40.0/22', '2603:1061:1300::/40', '2603:1063:6000::/35', '2620:1ec:8f8::/46', '2620:1ec:908::/46', '2a01:111:f402::/48']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -2072,16 +1602,6 @@
             "notes": "id: 31\nserviceArea: SharePoint\nserviceAreaDisplayName: SharePoint Online and OneDrive for Business\nurls: ['*.sharepoint.com']\nips: ['13.107.136.0/22', '40.108.128.0/17', '52.104.0.0/14', '104.146.128.0/17', '150.171.40.0/22', '2603:1061:1300::/40', '2603:1063:6000::/35', '2620:1ec:8f8::/46', '2620:1ec:908::/46', '2a01:111:f402::/48']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "104.146.128.0/17"
-            ],
-            "notes": "id: 31\nserviceArea: SharePoint\nserviceAreaDisplayName: SharePoint Online and OneDrive for Business\nurls: ['*.sharepoint.com']\nips: ['13.107.136.0/22', '40.108.128.0/17', '52.104.0.0/14', '104.146.128.0/17', '150.171.40.0/22', '2603:1061:1300::/40', '2603:1063:6000::/35', '2620:1ec:8f8::/46', '2620:1ec:908::/46', '2a01:111:f402::/48']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -2102,16 +1622,6 @@
             "notes": "id: 31\nserviceArea: SharePoint\nserviceAreaDisplayName: SharePoint Online and OneDrive for Business\nurls: ['*.sharepoint.com']\nips: ['13.107.136.0/22', '40.108.128.0/17', '52.104.0.0/14', '104.146.128.0/17', '150.171.40.0/22', '2603:1061:1300::/40', '2603:1063:6000::/35', '2620:1ec:8f8::/46', '2620:1ec:908::/46', '2a01:111:f402::/48']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "150.171.40.0/22"
-            ],
-            "notes": "id: 31\nserviceArea: SharePoint\nserviceAreaDisplayName: SharePoint Online and OneDrive for Business\nurls: ['*.sharepoint.com']\nips: ['13.107.136.0/22', '40.108.128.0/17', '52.104.0.0/14', '104.146.128.0/17', '150.171.40.0/22', '2603:1061:1300::/40', '2603:1063:6000::/35', '2620:1ec:8f8::/46', '2620:1ec:908::/46', '2a01:111:f402::/48']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -2132,16 +1642,6 @@
             "notes": "id: 31\nserviceArea: SharePoint\nserviceAreaDisplayName: SharePoint Online and OneDrive for Business\nurls: ['*.sharepoint.com']\nips: ['13.107.136.0/22', '40.108.128.0/17', '52.104.0.0/14', '104.146.128.0/17', '150.171.40.0/22', '2603:1061:1300::/40', '2603:1063:6000::/35', '2620:1ec:8f8::/46', '2620:1ec:908::/46', '2a01:111:f402::/48']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2603:1061:1300::/40"
-            ],
-            "notes": "id: 31\nserviceArea: SharePoint\nserviceAreaDisplayName: SharePoint Online and OneDrive for Business\nurls: ['*.sharepoint.com']\nips: ['13.107.136.0/22', '40.108.128.0/17', '52.104.0.0/14', '104.146.128.0/17', '150.171.40.0/22', '2603:1061:1300::/40', '2603:1063:6000::/35', '2620:1ec:8f8::/46', '2620:1ec:908::/46', '2a01:111:f402::/48']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -2162,16 +1662,6 @@
             "notes": "id: 31\nserviceArea: SharePoint\nserviceAreaDisplayName: SharePoint Online and OneDrive for Business\nurls: ['*.sharepoint.com']\nips: ['13.107.136.0/22', '40.108.128.0/17', '52.104.0.0/14', '104.146.128.0/17', '150.171.40.0/22', '2603:1061:1300::/40', '2603:1063:6000::/35', '2620:1ec:8f8::/46', '2620:1ec:908::/46', '2a01:111:f402::/48']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2603:1063:6000::/35"
-            ],
-            "notes": "id: 31\nserviceArea: SharePoint\nserviceAreaDisplayName: SharePoint Online and OneDrive for Business\nurls: ['*.sharepoint.com']\nips: ['13.107.136.0/22', '40.108.128.0/17', '52.104.0.0/14', '104.146.128.0/17', '150.171.40.0/22', '2603:1061:1300::/40', '2603:1063:6000::/35', '2620:1ec:8f8::/46', '2620:1ec:908::/46', '2a01:111:f402::/48']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -2192,16 +1682,6 @@
             "notes": "id: 31\nserviceArea: SharePoint\nserviceAreaDisplayName: SharePoint Online and OneDrive for Business\nurls: ['*.sharepoint.com']\nips: ['13.107.136.0/22', '40.108.128.0/17', '52.104.0.0/14', '104.146.128.0/17', '150.171.40.0/22', '2603:1061:1300::/40', '2603:1063:6000::/35', '2620:1ec:8f8::/46', '2620:1ec:908::/46', '2a01:111:f402::/48']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2620:1ec:8f8::/46"
-            ],
-            "notes": "id: 31\nserviceArea: SharePoint\nserviceAreaDisplayName: SharePoint Online and OneDrive for Business\nurls: ['*.sharepoint.com']\nips: ['13.107.136.0/22', '40.108.128.0/17', '52.104.0.0/14', '104.146.128.0/17', '150.171.40.0/22', '2603:1061:1300::/40', '2603:1063:6000::/35', '2620:1ec:8f8::/46', '2620:1ec:908::/46', '2a01:111:f402::/48']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -2222,16 +1702,6 @@
             "notes": "id: 31\nserviceArea: SharePoint\nserviceAreaDisplayName: SharePoint Online and OneDrive for Business\nurls: ['*.sharepoint.com']\nips: ['13.107.136.0/22', '40.108.128.0/17', '52.104.0.0/14', '104.146.128.0/17', '150.171.40.0/22', '2603:1061:1300::/40', '2603:1063:6000::/35', '2620:1ec:8f8::/46', '2620:1ec:908::/46', '2a01:111:f402::/48']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2620:1ec:908::/46"
-            ],
-            "notes": "id: 31\nserviceArea: SharePoint\nserviceAreaDisplayName: SharePoint Online and OneDrive for Business\nurls: ['*.sharepoint.com']\nips: ['13.107.136.0/22', '40.108.128.0/17', '52.104.0.0/14', '104.146.128.0/17', '150.171.40.0/22', '2603:1061:1300::/40', '2603:1063:6000::/35', '2620:1ec:8f8::/46', '2620:1ec:908::/46', '2a01:111:f402::/48']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -2252,16 +1722,6 @@
             "notes": "id: 31\nserviceArea: SharePoint\nserviceAreaDisplayName: SharePoint Online and OneDrive for Business\nurls: ['*.sharepoint.com']\nips: ['13.107.136.0/22', '40.108.128.0/17', '52.104.0.0/14', '104.146.128.0/17', '150.171.40.0/22', '2603:1061:1300::/40', '2603:1063:6000::/35', '2620:1ec:8f8::/46', '2620:1ec:908::/46', '2a01:111:f402::/48']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
             "protocol": "tcp",
             "ports": "80,443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-addresses": [
-                "2a01:111:f402::/48"
-            ],
-            "notes": "id: 31\nserviceArea: SharePoint\nserviceAreaDisplayName: SharePoint Online and OneDrive for Business\nurls: ['*.sharepoint.com']\nips: ['13.107.136.0/22', '40.108.128.0/17', '52.104.0.0/14', '104.146.128.0/17', '150.171.40.0/22', '2603:1061:1300::/40', '2603:1063:6000::/35', '2620:1ec:8f8::/46', '2620:1ec:908::/46', '2a01:111:f402::/48']\ntcpPorts: 80,443\nudpPorts: 443\ncategory: Optimize\nexpressRoute: True\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -2922,16 +2382,6 @@
             "notes": "id: 47\nserviceArea: Common\nserviceAreaDisplayName: Microsoft 365 Common and Office Online\nurls: ['*.office.net']\ntcpPorts: 443,80\nudpPorts: 443\ncategory: Default\nexpressRoute: False\nrequired: True",
             "protocol": "tcp",
             "ports": "443,80"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-domains": [
-                "office.net"
-            ],
-            "notes": "id: 47\nserviceArea: Common\nserviceAreaDisplayName: Microsoft 365 Common and Office Online\nurls: ['*.office.net']\ntcpPorts: 443,80\nudpPorts: 443\ncategory: Default\nexpressRoute: False\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
         },
         {
             "action": "allow",
@@ -6387,16 +5837,6 @@
             "action": "allow",
             "process": "ANY",
             "remote-domains": [
-                "cloud.microsoft"
-            ],
-            "notes": "id: 184\nserviceArea: Common\nserviceAreaDisplayName: Microsoft 365 Common and Office Online\nurls: ['*.cloud.microsoft']\ntcpPorts: 443\nudpPorts: 443\ncategory: Default\nexpressRoute: False\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-domains": [
                 "static.microsoft"
             ],
             "notes": "id: 193\nserviceArea: Common\nserviceAreaDisplayName: Microsoft 365 Common and Office Online\nurls: ['*.static.microsoft', '*.usercontent.microsoft']\ntcpPorts: 443\nudpPorts: 443\ncategory: Default\nexpressRoute: False\nrequired: True",
@@ -6417,30 +5857,10 @@
             "action": "allow",
             "process": "ANY",
             "remote-domains": [
-                "static.microsoft"
-            ],
-            "notes": "id: 193\nserviceArea: Common\nserviceAreaDisplayName: Microsoft 365 Common and Office Online\nurls: ['*.static.microsoft', '*.usercontent.microsoft']\ntcpPorts: 443\nudpPorts: 443\ncategory: Default\nexpressRoute: False\nrequired: True",
-            "protocol": "udp",
-            "ports": "443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-domains": [
                 "usercontent.microsoft"
             ],
             "notes": "id: 193\nserviceArea: Common\nserviceAreaDisplayName: Microsoft 365 Common and Office Online\nurls: ['*.static.microsoft', '*.usercontent.microsoft']\ntcpPorts: 443\nudpPorts: 443\ncategory: Default\nexpressRoute: False\nrequired: True",
             "protocol": "tcp",
-            "ports": "443"
-        },
-        {
-            "action": "allow",
-            "process": "ANY",
-            "remote-domains": [
-                "usercontent.microsoft"
-            ],
-            "notes": "id: 193\nserviceArea: Common\nserviceAreaDisplayName: Microsoft 365 Common and Office Online\nurls: ['*.static.microsoft', '*.usercontent.microsoft']\ntcpPorts: 443\nudpPorts: 443\ncategory: Default\nexpressRoute: False\nrequired: True",
-            "protocol": "udp",
             "ports": "443"
         },
         {
