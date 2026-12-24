@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
-  <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.7+-blue.svg" alt="Python 3.7+"></a>
+  <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.12+-blue.svg" alt="Python 3.12+"></a>
   <a href="https://github.com/gavinmorrison/little-snitch-cloud-rules/actions"><img src="https://img.shields.io/github/actions/workflow/status/gavinmorrison/little-snitch-cloud-rules/generate-cloud-rules.yml?branch=main" alt="GitHub Workflow Status"></a>
   <a href="https://pypi.org/project/requests/"><img src="https://img.shields.io/badge/requests-2.25.1+-green.svg" alt="Requests"></a>
   <a href="https://github.com/gavinmorrison/little-snitch-cloud-rules/commits/main"><img src="https://img.shields.io/github/last-commit/gavinmorrison/little-snitch-cloud-rules.svg" alt="Last Updated"></a>
@@ -49,13 +49,12 @@ If you use **Little Snitch** on macOS and rely on cloud services, this script he
 ## Prerequisites
 
 - macOS with [Little Snitch](https://www.obdev.at/products/littlesnitch/index.html).
-- Python 3.7+  
-- Python package: `requests`  
+- [uv](https://docs.astral.sh/uv/), which installs Python 3.12 or later and the `requests` package by itself.
 
-Install dependencies:
+Generate the rules:
 
 ```bash
-pip install requests
+uv run generate_cloud_rules.py
 ```
 
 ## **Disclaimer**

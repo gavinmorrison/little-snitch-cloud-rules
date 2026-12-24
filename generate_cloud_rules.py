@@ -10,7 +10,7 @@ https://help.obdev.at/littlesnitch4/lsc-rule-group-subscriptions
 GitHub Repository: https://github.com/gavinmorrison/little-snitch-cloud-rules
 Author: Gavin Morrison
 License: MIT
-Requires: Python 3.7+, requests
+Requires: Python 3.12+, requests
 
 Disclaimer:
 This project is NOT affiliated with Objective Development or Little Snitch.
